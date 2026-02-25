@@ -9,7 +9,7 @@ const Hero = () => {
     <section id="home" className="hero">
       <div className="hero-text">
         <h2>Hi, I'm Swathi</h2>
-        <h3>Full Stack Developer | AI Agent </h3>
+        <h3>Full Stack Developer | UI/UX | AI Agent </h3>
         <a href="#contact" className="herobtn-primary">Let's Connect</a>
       </div>
        
