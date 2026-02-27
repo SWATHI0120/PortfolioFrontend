@@ -6,8 +6,9 @@
 
 .section-title {
   font-size: 2rem;
+  margin-top: 1.4rem;
   margin-bottom: 2rem;
-  color: #b54cf2,;
+  color: #b54cf2;
   text-transform: uppercase;
   letter-spacing: 1px;
 }

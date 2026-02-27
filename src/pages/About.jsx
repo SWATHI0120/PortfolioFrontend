@@ -11,7 +11,7 @@ const About = () => {
   <button
     className="resume-btn"
     onClick={() =>
-      window.open("https://drive.google.com/file/d/1mYtjvV4VbCbIRq5uN2we46vX_OuyNRGT/view?usp=sharing", "_blank")
+      window.open("https://drive.google.com/file/d/1cI_uFkoRJOmJjU9BW9l5mnbvcI4lfHO5/view?usp=sharing", "_blank")
     }
   >
     View My Resume
@@ -20,8 +20,9 @@ const About = () => {
       <div className="about-box">
       <h2>About Me</h2>
       <p>
-        Hi! I’m a React developer who loves building clean, responsive, and high-performing web apps. I’ve worked on projects using the MERN stack, where I handled both the frontend and backend to create smooth user experiences. I’ve also developed an AI Agent application, combining smart features with intuitive design to make the app both powerful and easy to use.
-        I enjoy learning new technologies, turning ideas into real projects, and writing code that feels as good to use as it does to build.
+    Hi! I’m a React developer and UI/UX designer who loves building clean, responsive, and high-performing web applications. I’ve worked on projects using the MERN stack, handling both the frontend and backend to create smooth, user-friendly experiences.
+Alongside development, I specialize in UI/UX design, crafting intuitive interfaces and engaging visuals using Figma and Canva. My design process focuses on user-centered thinking, ensuring that every element not only looks great but also enhances usability and flow.
+I’ve also developed an AI Agent application, combining smart functionality with thoughtful design to make the app both powerful and easy to use. I enjoy learning new technologies, transforming creative ideas into real-world projects, and writing code and designs that feel as good to use as they do to build.
       </p>
       </div>
 

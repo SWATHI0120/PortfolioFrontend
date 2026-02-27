@@ -4,7 +4,7 @@ import img1 from "../assets/Project portfolio.png";
 import img2 from "../assets/fresh mart.png";
 import img3 from "../assets/Expensetracker.png";
 import img4 from "../assets/Eventproject.png";
-
+import "../styles/projectcard.css";
 
 const Projects = () => {
   return (
@@ -16,8 +16,8 @@ const Projects = () => {
           description="This is a personal portfolio website built to showcase my skills, projects, and experience. It highlights my work, resume, and contact information in a professional layout."
           image={img1}
           techStack={["React", "CSS", "JavaScript"]}
-          codeLink="https://github.com/myrepo"
-          demoLink="https://myportfolio.com"
+          codeLink="https://github.com/SWATHI0120/PortfolioFrontend"
+          demoLink="https://portfolio-frontend-three-iota.vercel.app/"
           detailsLink="https://myportfolio.com/details"
         />
         <ProjectCard

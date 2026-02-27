@@ -1,16 +1,13 @@
-/* Wrapper for both sections */
+/* ===== Resume Button ===== */
 .resume-button-wrapper {
   display: flex;
   justify-content: center;
   width: 100%;
   margin-top: -15px;
   margin-bottom: 60px;
-  /* margin-left: 20px; */
-  
 }
 
 .resume-btn {
- 
   padding: 10px 20px;
   border: 2px solid #b65eff;
   border-radius: 25px;
@@ -29,9 +26,9 @@
   box-shadow: 0 4px 12px rgba(182, 94, 255, 0.4);
 }
 
+/* ===== About Box ===== */
 .about-box {
-  /* border: 2px solid transparent; */
- border: 2px solid #d946ef; 
+  border: 2px solid #d946ef;
   padding: 20px;
   border-radius: 16px;
   transition: all 0.5s ease;
@@ -39,7 +36,7 @@
 }
 
 .about-box:hover {
-  border: 2px solid #d946ef; /* pink-violet border */
+  border: 2px solid #d946ef;
   transform: scale(1.02);
   box-shadow: 0 0 10px #d946ef33;
 }
@@ -48,14 +45,12 @@
   margin-top: 0;
   margin-bottom: 10px;
   font-size: 27px;
-  
   background: linear-gradient(90deg, #ff41bc, #b54cf2, #b54cf2, #ff41bc);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  background-clip: text; /* For modern browsers */
+  background-clip: text;
   color: transparent;
 }
-
 
 .about-box p {
   margin: 0;
@@ -64,36 +59,36 @@
   font-size: 20px;
 }
 
-
+/* ===== Education + Internship Wrapper ===== */
 .education-internship-wrapper {
   display: flex;
   gap: 2rem;
   justify-content: center;
   align-items: flex-start;
-  flex-wrap: wrap; /* Responsive on small screens */
+  flex-wrap: nowrap; /* default desktop: side by side */
   margin-top: 4rem;
+  margin-bottom: -4rem;
 }
 
-
-
-/* Shared box style for both education and internship */
+/* ===== Shared Section Box ===== */
 .education-section {
-  border: 2px solid #d946ef; 
+  border: 2px solid #d946ef;
   background: linear-gradient(135deg, #684970, #794787);
   color: #ffffff;
-   transition: all 0.5s ease;
-  padding: 0.7rem;
+  transition: all 0.5s ease;
+  padding: 1rem;
   border-radius: 20px;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
-  width: 495px; /* Set equal width */
+  width: 495px; /* default desktop size */
 }
-.education-section:hover{
-   border: 2px solid #d946ef; /* pink-violet border */
+
+.education-section:hover {
+  border: 2px solid #d946ef;
   transform: scale(1.02);
   box-shadow: 0 0 10px #d946ef33;
 }
 
-/* Heading style */
+/* Heading */
 .education-section h2 {
   font-size: 1.75rem;
   font-weight: 700;
@@ -103,7 +98,7 @@
   gap: 0.5rem;
 }
 
-/* Timeline marker */
+/* ===== Timeline Styles ===== */
 .education-card {
   display: flex;
   align-items: flex-start;
@@ -112,7 +107,6 @@
   padding-left: 2.5rem;
 }
 
-/* Dot at the start of each timeline item */
 .dot {
   width: 12px;
   height: 12px;
@@ -143,10 +137,6 @@
   margin: 0;
 }
 
-.edu-title.current {
-  color: #ffffff;
-}
-
 .edu-dates {
   font-size: 0.9rem;
   color: #c0c2d8;
@@ -166,7 +156,7 @@
   margin: 0.1rem 0;
 }
 
-/* Badges */
+/* ===== Badges ===== */
 .badge {
   padding: 0.3rem 0.8rem;
   font-size: 0.7rem;
@@ -201,9 +191,60 @@
   background: #5a0f44;
 }
 
-
+/* ===== Section Wrapper ===== */
 .section {
   padding: 4rem 2rem;
   max-width: 1080px;
   margin: auto;
+}
+
+/* ===== 📱 Mobile View Adjustments ===== */
+@media (max-width: 768px) {
+  .education-internship-wrapper {
+    flex-direction: column;   /* stack vertically */
+    align-items: center;
+    gap: 1.5rem;
+    padding-inline: 1rem;
+  }
+
+  .education-section {
+    width: 95%;
+    max-width: 360px;   /* shrink box */
+    padding: 0.8rem;
+  }
+
+  .education-section h2 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .edu-title {
+    font-size: 1rem;
+  }
+
+  .edu-content p,
+  .edu-dates {
+    font-size: 0.85rem;
+  }
+
+  .badge,
+  .view-badge {
+    font-size: 0.65rem;
+    padding: 0.2rem 0.6rem;
+  }
+
+  .about-box h2 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .about-box p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .resume-btn {
+    font-size: 0.85rem;
+    padding: 8px 16px;
+  }
 }

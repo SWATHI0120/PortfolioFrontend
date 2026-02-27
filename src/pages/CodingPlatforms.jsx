@@ -5,10 +5,10 @@ const codingPlatforms = [
   {
     name: 'LeetCode',
     icon: 'https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png',
-    problemsSolved: 46,
+    problemsSolved: 160,
     rank: '111,169',
     batch: '2025',
-    link: 'https://leetcode.com/u/swathi00123/',
+    link: 'https://leetcode.com/u/swathi5002/',
   },
   {
     name: 'CodeChef',
@@ -38,7 +38,7 @@ const codingPlatforms = [
     name: 'SkillRack',
     icon: 'https://cdn.skillrack.com/img/logo.gif',
    
-    problemsSolved: 345,
+    problemsSolved: 362,
     rank: 'Level 6',
     batch: '2025',
     link: 'https://www.skillrack.com/faces/resume.xhtml?id=484664&key=a61fcf01922240b7667029f67760d6ed66016335',

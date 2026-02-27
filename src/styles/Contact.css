@@ -11,7 +11,10 @@
 /* === Title & Subtitle === */
 .contact-title {
   font-size: 2.5rem;
-  color: #e33890;
+   background: linear-gradient(90deg, #ff41bc, #b54cf2, #ff41bc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
   font-weight: bold;
   margin-bottom: 10px;
   margin-top: -20px;
@@ -83,6 +86,7 @@
   outline: none;
   transition: 0.3s ease;
   width: 100%;
+  font-family: 'Times New Roman', Times, serif;
 }
 
 .contact-input:focus,
@@ -126,7 +130,7 @@
 }
 
 .contact-button-submit:hover {
-  background: #a02c83;
+  background: #581250;
 }
 
 /* === Toastify Styles === */

@@ -21,11 +21,14 @@
 }
 
 
+
 .skills-wrapper {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 2rem;
+  gap: 2rem;                /* space between grid items */
+  padding-inline: 2rem;     /* left + right padding */
 }
+
 
 @media (max-width: 1024px) {
   .skills-wrapper {
